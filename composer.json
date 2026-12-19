@@ -2,6 +2,12 @@
 	"name": "b13/processed-file-rename",
 	"type": "typo3-cms-extension",
 	"description": "Rename processed files when a file is renamed",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=processed-file-rename",
+	"support": {
+		"docs": "https://github.com/b13/processed-file-rename#readme",
+		"source": "https://github.com/b13/processed-file-rename",
+		"issues": "https://github.com/b13/processed-file-rename/issues"
+	},
 	"version": "1.0.0",
 	"require": {
 		"typo3/cms-backend": "^10.4 || ^11.5 || ^12.1"
