@@ -4,6 +4,19 @@
 
 This extension extends the renaming of files within the fileadmin folder. Renaming a file will also trigger recreating all processed file variants of that file, using the new file name as a basis.
 
+## Requirements
+
+| Version | TYPO3        | PHP  |
+|---------|--------------|------|
+| 2.x     | v13.4, v14.3 | 8.2+ |
+| 1.x     | v10.4–v12.4  | 7.4+ |
+
+Install it with Composer:
+
+```
+composer req b13/processed-file-rename
+```
+
 ## Why?
 
 For SEO (and accessibility) reasons, file names should have unique, descriptive, and clear names.
