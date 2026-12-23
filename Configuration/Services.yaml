@@ -6,9 +6,3 @@ services:
 
   B13\ProcessedFileRename\:
     resource: '../Classes/*'
-
-  B13\ProcessedFileRename\EventListener\DeleteProcessedFilesAfterRename:
-    tags:
-      - name: event.listener
-        identifier: 'processedFileRename'
-        event: TYPO3\CMS\Core\Resource\Event\AfterFileRenamedEvent
